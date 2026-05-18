@@ -15,8 +15,8 @@ Walks through a screener as a test respondent and reports two things: (1) does t
 
 ## Workflow
 
-1. Open the URL with your browser automation tool (e.g., `playwright open <url>` or `bpx browse -s=<session> open <url>` on HubSpot). Use a session name so subsequent commands attach to the same browser.
-2. Take a snapshot (e.g., `bpx browse -s=<session> snapshot`) — captures the page's accessibility tree with element refs used for clicking. Look for the question headings, control types, options, and required (`*`) markers.
+1. Open the URL with your browser automation tool (e.g., `playwright open <url>`). Use a session name so subsequent commands attach to the same browser.
+2. Take a snapshot — captures the page's accessibility tree with element refs used for clicking. Look for the question headings, control types, options, and required (`*`) markers.
 3. **Verify input types via JS.** ARIA roles in the snapshot can lie — questions that say "select all that apply" sometimes render as `type="radio"` with a shared `name` (single-select). Confirm with a browser eval command:
    ```js
    () => Array.from(document.querySelectorAll('input[type=radio], input[type=checkbox]'))

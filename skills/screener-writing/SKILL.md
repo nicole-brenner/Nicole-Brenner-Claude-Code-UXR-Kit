@@ -5,7 +5,7 @@ description: Use when a UX researcher wants to draft, review, expand, or edit a 
 
 # Screener and discussion guide writing
 
-Drafts and edits recruitment screeners. Output is a markdown screener doc that's ready to transcribe into SurveyMonkey, with per-question programming notes and a quota table for UX Ops.
+Drafts and edits recruitment screeners. Output is a markdown screener doc that's ready to transcribe into SurveyMonkey, with per-question programming notes and a quota table for your recruiting team.
 
 Screeners and discussion guides need a specific register: neutral, balanced, no embedded answers, single-barrel questions. The principles are the same for both; the output format differs.
 
@@ -123,9 +123,9 @@ If the brief is missing, ask. Don't draft a screener without one — you'll gues
 
 ### Hide qualifying answers
 
-The biggest screener antipattern is telegraphing the right answer through option phrasing. A respondent reading "Yes, I use voice in HubSpot **very often**" knows that's the desirable answer and clicks it whether or not it's true.
+The biggest screener antipattern is telegraphing the right answer through option phrasing. A respondent reading "Yes, I use [your feature] **very often**" knows that's the desirable answer and clicks it whether or not it's true.
 
-- **Bad:** "How often do you use voice in HubSpot?" → "Yes, very often" / "No, never"
+- **Bad:** "How often do you use [your feature]?" → "Yes, very often" / "No, never"
 - **Good:** Behavior matrix with a neutral frequency scale (Daily / Weekly / Monthly / Tried it / Never) where the qualifying answer isn't visually distinct from the disqualifying ones.
 - Same rule for "this is my normal day" — descriptive tails on scale options bias responses.
 
@@ -147,9 +147,9 @@ Every gate question gets a programming note inline: `Programming note: Continue 
 
 ### Stratification quota table as a deliverable
 
-A table at the end of the screener with target counts per bucket — not just "recruiting preference" notes scattered through the questions. UX Ops uses this directly for sourcing.
+A table at the end of the screener with target counts per bucket — not just "recruiting preference" notes scattered through the questions. Your recruiting team uses this directly for sourcing.
 
-## Standard HubSpot screener structure
+## Standard screener structure
 
 Order matters. Hard gates first (cheap to terminate), behavioral and stratification questions in the middle, logistics + contact at the end.
 
