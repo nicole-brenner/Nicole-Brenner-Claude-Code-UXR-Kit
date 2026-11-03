@@ -68,7 +68,7 @@ Anything decided or deferred in the meeting, regardless of the owner's involveme
 - Hypotheticals not committed to ("we could do X")
 - Action items / TODOs (those belong in a separate task tracker)
 
-Deferred decisions count if there's a revisit trigger ("we'll decide once Anthony weighs in," "table until next sprint"). Deferred-without-revisit is also worth logging — flag it as such so the user can decide whether to chase it down.
+Deferred decisions count if there's a revisit trigger ("we'll decide once Jordan weighs in," "table until next sprint"). Deferred-without-revisit is also worth logging — flag it as such so the user can decide whether to chase it down.
 
 ## Output format
 

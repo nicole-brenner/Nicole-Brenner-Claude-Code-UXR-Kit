@@ -246,6 +246,6 @@ Save the resulting framework to `.context/[study-name]-analysis-framework.md` so
 - "New session. [participant info]. Transcript: [paste]"
 - "Run analysis on P4's transcript"
 - "Analyze this — [transcript pasted]"
-- "Code the Fionn transcript"
+- "Code the P3 transcript"
 - "Session 5 done. Here's the transcript."
 - "Same framework as before. [transcript attached]"

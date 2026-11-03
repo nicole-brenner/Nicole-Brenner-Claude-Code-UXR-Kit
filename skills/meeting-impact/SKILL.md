@@ -28,7 +28,7 @@ Sibling of [`meeting-decisions`](../meeting-decisions/SKILL.md) which handles de
 ## Inputs to gather from the user
 
 1. **The meeting input** (one of the accepted forms above).
-2. **Context label** (one short phrase) — e.g. "Signal Radar review with Anthony 2026-04-29", "AI UX team meeting 2026-04-30". Used in the output header.
+2. **Context label** (one short phrase) — e.g. "Research readout with Jordan 2026-04-29", "AI UX team meeting 2026-04-30". Used in the output header.
 3. **Owner identifier** — whose impact bar to apply. The skill is filtering for "what counts as receipts for *this person's* portfolio." Default: assume the user themselves. If reviewing a peer's meeting for them, explicitly ask whose receipts should count.
 4. **The owner's artifacts (optional but useful)** — if the user can name 3-8 specific artifacts they've shipped (e.g., "quarterly listening study, AI readiness survey, discovery sprint synthesis"), the skill can match references in the transcript more precisely. Without this list, fall back to surfacing any reference to "research / study / framework / method" that another person attributes to the owner.
 5. **Output destination** — ask:
